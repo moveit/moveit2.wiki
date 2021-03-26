@@ -24,7 +24,7 @@ Run tylerjw/industrial_ci@clang-tidy-modified-filter
 Running test 'source_tests'
 ```
 
-To re-create this job locally you need a checkout of moveit2 at the commit you want to test.  For the sake of this example we'll say it is at `~/code/ws_moveit2/src/moveit2`.  This is the command you want to run to locally run this:
+To re-create this job locally you need a checkout of moveit2 at the commit you want to test.  For the sake of this example we'll say it is at `~/code/ws_moveit2/src/moveit2`.  Below is the command you want to run this locally.  Note that I'm using the `ros2 run` system because I have industrial_ci built with colcon.  If you build with catkin you can still do this (as the actual testing is done in a container and doesn't care what version of ros you built industrial_ci with) using `rosrun` like it shows in the industrial CI instructions.
 
 ```bash
 ros2 run industrial_ci rerun_ci ~/code/ws_moveit2/src/moveit2 \
