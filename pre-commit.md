@@ -23,3 +23,13 @@ Lastly, if you get errors about `clang-format-10` this should fix it:
 ```
 sudo apt install clang-format-10
 ```
+
+## Ubuntu 18.04 Note
+
+This will not work with python2 (you really shouldn't be using python2 anyway, it is EOL).  To set this up on 18.04 do this:
+
+```bash
+sudo apt install python3-pip
+pip3 install pre-commit
+echo  'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+```
